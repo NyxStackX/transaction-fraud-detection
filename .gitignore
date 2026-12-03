@@ -127,3 +127,20 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Local development
+dependency-report.json
+.DS_Store
+*.swp
+*.swo
+
+# Environment variables
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Model artifacts
+*.pkl
+*.joblib
